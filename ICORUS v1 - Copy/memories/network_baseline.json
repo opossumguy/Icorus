@@ -1,0 +1,65 @@
+[
+    {
+        "ip": "192.168.4.23",
+        "mac": "A4:BB:6D:55:2C:01",
+        "name": "ClearCommo",
+        "type": "SMB",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.1",
+        "mac": "C4:A8:16:21:90:54",
+        "name": "Unknown",
+        "type": "Web",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.51",
+        "mac": "B4:3A:45:2F:8A:08",
+        "name": "Unknown",
+        "type": "Web",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.45",
+        "mac": "A4:30:7A:DA:55:82",
+        "name": "Unknown",
+        "type": "Proxy",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.24",
+        "mac": "F8:1A:2B:15:BA:2D",
+        "name": "Unknown",
+        "type": "Silent Host",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.37",
+        "mac": "DC:E5:5B:BF:DA:FE",
+        "name": "Unknown",
+        "type": "Silent Host",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.22",
+        "mac": "D0:6D:C9:3A:28:60",
+        "name": "Unknown",
+        "type": "Silent Host",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.49",
+        "mac": "C8:C6:FE:73:DC:F2",
+        "name": "Unknown",
+        "type": "Silent Host",
+        "vendor": "Unknown"
+    },
+    {
+        "ip": "192.168.4.76",
+        "mac": "40:74:E0:1D:2B:99",
+        "name": "Unknown",
+        "type": "Silent Host",
+        "vendor": "Unknown"
+    }
+]

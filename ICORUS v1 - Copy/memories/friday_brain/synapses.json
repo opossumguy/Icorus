@@ -1,0 +1,25 @@
+{
+    "memory_bank": [
+        {
+            "time": 1770941290.8280833,
+            "msg": "hello",
+            "reply": "I've noted that in my synapses for future reference."
+        },
+        {
+            "time": 1770941299.0860295,
+            "msg": "how are you",
+            "reply": "I'm functioning perfectly. My memory banks are now persistent."
+        },
+        {
+            "time": 1770941308.4450083,
+            "msg": "what can you do?",
+            "reply": "I've noted that in my synapses for future reference."
+        },
+        {
+            "time": 1770941318.750261,
+            "msg": "so what can you do?",
+            "reply": "I've noted that in my synapses for future reference."
+        }
+    ],
+    "persona": "Professional Assistant"
+}
